@@ -42,12 +42,6 @@ docker-compose down
 - 🔒 **Isolated network** for secure container communication
 - 💾 **Persistent data storage** with volume management
 
-## 🔧 Architecture
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│  Frontend   │────▶│   Backend   │────▶│  Database   │
-│   (Port 80) │     │  (Port 5000)│     │ (Port 5432) │
-└─────────────┘     └─────────────┘     └─────────────┘
-
 ## 📝 Key Learnings
 
 - Multi-stage Docker builds for optimization
